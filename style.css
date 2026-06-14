@@ -1,0 +1,328 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+:root {
+	--black: #2d2d2d;
+	--white: #fff;
+	--green: #009379;
+	--red: #ff6250;
+	--pink: #f3afa8;
+	--grey: #f3f3f3;
+	--yellow: #f7d684;
+    --font-family: "Epilogue", sans-serif;
+    --second-family: "Mulish", sans-serif;
+    --third-family: "Caveat", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: 0;
+}
+ul,ol{
+    list-style-type: none;
+}
+h1,h2,h3,h4,h5,h6,p,span {
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+}
+.container{
+   max-width: 1280px;
+    margin: auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.topBar{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 24px 42px;
+    height: 78px;
+}
+.logo{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 150%;
+    color: var(--black);
+}
+.nav{
+    display: flex;
+    gap: 24px;
+    margin-left: auto;
+}
+.nav a{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 159%;
+    color: var(--black);
+}
+.hero{
+    padding: 42px 24px;
+    height: 444px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.hero .heroContent{
+    height: 328px;
+    min-width: 320px;
+    max-width: 620px;
+}
+.hero .heroContent h6{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 150%;
+    color: var(--black);
+    margin: 24px 50px;
+}
+.hero .heroContent h1{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 68px;
+    color: var(--black);
+    margin: 0px 43px;
+}
+.hero .heroContent p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 159%;
+    color: var(--black);
+    margin: 10px 47px;
+}
+button{
+    padding: 15px 53px;
+    width: 188px;
+    height: 60px;
+    background: var(--black);
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--white);
+    border: none;
+    margin: 24px 47px;
+    border-radius: 16px;
+}
+.hero .heroImage{
+    width: 480px;
+    height: 360px;
+    min-width: 320px;
+    max-width: 480px;
+    margin-left: auto;
+}
+.brands{
+    padding: 42px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 190px;
+    justify-content: center;
+}
+.ProductSection {
+    padding: 42px 24px;
+    background-color: #fcfcfc;
+}
+.Product {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    flex-wrap: nowrap;
+    
+}
+.Product .Product-card {
+    min-width: 250px;
+    padding: 35px 24px;
+    text-align: center;
+}
+.Product .Product-card img {
+    height: auto;
+    overflow: hidden;
+    padding: 24px 30px;
+}
+.Product .Product-card h4 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 27px;
+    line-height: 156%;
+    text-align: center;
+    color: var(--black);
+}
+.Product .Product-card p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 159%;
+    text-align: center;
+    color: var(--black);
+    padding: 10px 32px;
+}
+.WorkSection {
+    padding: 42px 24px;
+    background-color: var(--white);
+}
+.WorkSection  h1{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 131%;
+    text-align: center;
+    color: var(--black);
+    padding: 14px 0px;
+}
+.WorkSection .Work {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+}
+.WorkSection .Work .Work-card {
+    width: 394px;
+    height: 419px;
+    min-width: 320px;
+}
+.WorkSection .Work .Work-card img {
+    width: 394px;
+    height: 330px;
+    object-fit: cover;
+}
+.WorkSection .Work .Work-card h4 {
+     font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 150%;
+    color: var(--black);
+}
+.WorkSection .Work .Work-card p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 159%;
+    color: var(--black);
+}    
+.TestimonialSection {
+    padding: 42px 24px;
+    background-color: var(--white);
+}
+.TestimonialSection h1 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 131%;
+    text-align: center;
+    color: var(--black);
+}
+.TestimonialSection .Testimonial {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    padding-top: 20px;
+}
+.TestimonialSection .Testimonial .Testimonial-card {
+    padding: 42px 44px;
+    width: 394px;
+    height: 330px;
+    min-width: 320px;
+    background-color: var(--grey);
+} 
+.Testimonial-card h6{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 150%;
+    color: var(--black);
+}
+.TestimonialSection .Testimonial .Testimonial-card p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 159%;
+    color: var(--black);
+}
+.TestimonialSection .Testimonial .Testimonial-card h4 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 150%;
+    color: var(--black);
+}
+.Testimonial-card .client {
+    padding-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 17px;
+}
+
+.FooterSection {
+    padding: 42px 70px;
+    background-color: var(--white);
+}
+.FooterSection .Footer {
+    display: flex;
+    flex-wrap: wrap;
+}
+.FooterSection .footerCard {
+    width: 570px;
+    height: 159px;
+    min-width: 320px;
+   
+}
+.FooterSection .footerCard h1 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 131%;
+    color: var(--black);
+}
+.FooterSection .footerCard p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 159%;
+    color: var(--black);
+    padding: 24px 0px;
+}
+.FooterSection .footerCard .socialMedia {
+    display: flex;
+    gap: 24px;
+    padding-bottom: 90px;
+}
+.FooterSection .footerForm {
+    width: 520px;
+    height: 232px;
+    min-width: 320px;
+    max-width: 520px; 
+    margin-left: auto;
+    
+}
+.FooterSection .footerForm form input {
+    padding: 16px 24px;
+    width: 520px;
+    height: 59px;
+    min-width: 320px;
+    max-width: 520px;
+    background-color: var(--grey);
+    border: none;
+    margin-top: 13px;
+   
+}
+.FooterSection .footerForm button {
+	padding: 10px 51px;
+    width: 189px;
+    height: 61px;
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 25px;
+	line-height: 150%;
+	text-align: center;
+	color: var(--white);
+}
+.FooterSection .footerForm button {
+    margin: 35px 0px;
+}
